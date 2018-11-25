@@ -9,6 +9,7 @@ A capability must be established to save the test cases in a test suite or test 
 
 **1. Setting up Orange:**
 Download latest version of Orange from [here]( https://orange.biolab.si/download/)
+![image](https://user-images.githubusercontent.com/4659907/48974700-3e386500-f085-11e8-8d69-6dbe96baa3a1.png)
 
 
 
