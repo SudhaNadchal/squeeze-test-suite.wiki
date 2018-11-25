@@ -3,6 +3,6 @@ Selection of distinct test case in a test suite by eliminating the duplicate tes
 The model developed for this is based on Orange. Orange
 
 
-Terms of use:
+**Terms of use:**
 Orange is an open source project. If you include it within your programs, please comply with the [licence](https://orange.biolab.si/license/). It is attributed to  Orange, Data Mining Fruitful & Fun.For more details visit http://orange.biolab.si/
 
