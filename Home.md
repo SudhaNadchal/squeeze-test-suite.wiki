@@ -13,11 +13,14 @@ Download latest version of Orange from [here]( https://orange.biolab.si/download
 ![image](https://user-images.githubusercontent.com/4659907/48974700-3e386500-f085-11e8-8d69-6dbe96baa3a1.png)
 
 **2. Install Text Add-on in Orange:**
-Navigate to Options -> Add-ons. Search "Text" Add-on and install.
+In Orange canvas Navigate to Options -> Add-ons. Search "Text" Add-on and install.
 ![image](https://user-images.githubusercontent.com/4659907/48977956-89289b80-f0ca-11e8-80bc-d300ee3fdbb8.png)
 
 
 **3. Open Workflow**
+Download or clone project squeeze-test-suite. Open workflow file "SqueezeTestSuite.ows" from File menu of orange canvas.
+
+![image](https://user-images.githubusercontent.com/4659907/48978565-05bf7800-f0d3-11e8-9f25-801fd28ba6b7.png)
 
 
 
