@@ -23,6 +23,10 @@ Download or clone project squeeze-test-suite. Open workflow file "SqueezeTestSui
 ![image](https://user-images.githubusercontent.com/4659907/48978565-05bf7800-f0d3-11e8-9f25-801fd28ba6b7.png)
 
 
+**4. Import documents**
+Click on "Import 
+
+
 
 
 
