@@ -1,0 +1,1 @@
+Selection of distinct test cases by eliminating the duplicate test cases and merging of functionally related test cases
