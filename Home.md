@@ -1,3 +1,6 @@
+
+## **Squeeze Test Suite using Orange**
+
 **What is it?**
 Selection of distinct test case in a test suite by eliminating the duplicate test cases and merging of functionally related test cases are the two major challenges in product testing. As a solution to these problems, I propose a data mining based model that anyone can use. This solution provides visual representation of two or more test case pairs in a test suite that are identical or functionally related. This can be used as an input in order to eliminate the duplicate test cases and also for functionally merging the test cases; thus making a leaner test suite.
 
@@ -5,7 +8,7 @@ Selection of distinct test case in a test suite by eliminating the duplicate tes
 The model developed for this is developed using Orange. Orange is a comprehensive, component-based software suite for machine learning and data mining.
 
 Pre-requisite:
-A capability must be established to save the test cases in a test suite or test folder of interest as individual text files in a folder. This serves as input to the model. If any test case contains any attachments that needs to be ignored. If the test cases are managed in HP ALM, this can be established using REST API of ALM.
+A capability must be established to save the test cases in a test suite or test plan folder of interest as individual text files in a folder. This serves as input to the model. If any test case contains any attachments that needs to be ignored. If the test cases are managed in HP ALM, this can be established using REST API of ALM.
 
 **1. Setting up Orange:**
 
@@ -24,7 +27,12 @@ Download or clone project squeeze-test-suite. Open workflow file "SqueezeTestSui
 
 
 **4. Import documents**
-Click on "Import 
+Click on "Import Documents" widget and import test case folder of choice. For the purpose of demonstrating I have imported the sample test cases for google search written in Gherkin syntax from the folder "GherkinTests" provided in this repo.
+
+![image](https://user-images.githubusercontent.com/4659907/49338041-0dd36680-f643-11e8-9cec-7c4383d6ae5f.png)
+
+**5
+
 
 
 
