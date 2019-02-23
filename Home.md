@@ -8,11 +8,13 @@ Selection of distinct test case in a test suite by eliminating the duplicate tes
 ![untitled diagram](https://user-images.githubusercontent.com/4659907/53282506-7c195800-375e-11e9-8c13-3241711c6bde.jpg)
 
 
-**Coming to the point..**
-The model developed for this is developed using Orange. Orange is a comprehensive, component-based software suite for machine learning and data mining.
+**How to achieve it?.**
 
-Pre-requisite:
-A capability must be established to save the test cases in a test suite or test plan folder of interest as individual text files in a folder. This serves as input to the model. If any test case contains any attachments that needs to be ignored. If the test cases are managed in HP ALM, this can be established using REST API of ALM.
+The model is developed using Orange. Orange is a visual programming software suite for machine learning and data mining.
+It has components for Text Mining. With Orange Text mining component, suite of text files belonging to each test case in a test suite can be imported. Then text classification algorithm is applied in order to obtain a visual representation of the functionally related or duplicate test cases. 
+
+**Pre-requisite**:
+A capability must be established to save the test cases in a test suite or test plan folder as individual text files in a folder. This serves as input to the model. If any test case contains any attachments that needs to be ignored. If the test cases are managed in HP ALM, exporting the test cases into text files can be established using REST API of ALM.
 
 **1. Setting up Orange:**
 
@@ -37,11 +39,12 @@ Click on "Import Documents" widget and import test case folder of choice. For th
 
 **5. View the documents**
 Once the documents are imported, they can be viewed using Corpus viewer widget.
+"Corpus" is simply a complicated name for “lots of text”. Any collection of text could be called as corpus.
 
 ![image](https://user-images.githubusercontent.com/4659907/49342553-da183100-f682-11e8-94a5-80a93124e3ee.png)
 
-**6 Text Preprocessing**
-Preprocessing a text is a vital step in text mining. Let's inspect the  text without any preprocessing from the corpus using word cloud widget.
+**6 Text Pre-processing **
+Pre-processing a text is a vital step in text mining. Let's inspect the  text without any preprocessing from the corpus using word cloud widget.
 
 
 ![image](https://user-images.githubusercontent.com/4659907/49342606-ae497b00-f683-11e8-959a-82a971a29617.png)
@@ -51,8 +54,10 @@ It's indeed a clutter!.. Without any preprocessing, the most frequent words are 
 ![image](https://user-images.githubusercontent.com/4659907/49342754-15b3fa80-f685-11e8-80bf-3ced2fb3eebb.png)
 
 With preprocessing we can remove these frequently used and uninteresting words to get to the words of our interest.
-The punctuation can be removed by tokenization. The regular expression \w+ keeps only words and discards anything else. Additional preprocessing can be performed using stopwords.  The reason why stop words are critical is that, if we remove the words that are very commonly used in a given language, we can focus on the important words instead. Stopwords can be filtered by maintaining the list of commonly used words that does not add any value to distinctly identify the document.
+The punctuation can be removed by tokenization. The regular expression \w+ keeps only words and discards anything else. Additional preprocessing can be performed using stopwords.  The reason why stop words are critical is that, if we remove the words that are very commonly used in a given language, we can focus on the important words instead. Stop-words can be filtered by maintaining the list of commonly used words that does not add any value to distinctly identify the document.
 StopWords.txt file can be updated with uninterested/commonly used conjunctions and  prepositions for better text mining results.
+
+**6 Bag of words**
 
 
 
